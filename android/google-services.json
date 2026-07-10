@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "423919950269",
+    "project_id": "fir-complete-100db",
+    "storage_bucket": "fir-complete-100db.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:423919950269:android:d95956b2a5c42a1cff5ad4",
+        "android_client_info": {
+          "package_name": "com.example.firebasecomplete"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAjpK6JHxs2TIzJZg8Yj-x2vPFPsoHCPuI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
